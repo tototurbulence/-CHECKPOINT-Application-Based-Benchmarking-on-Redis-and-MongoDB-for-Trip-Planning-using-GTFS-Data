@@ -1,0 +1,26 @@
+route_id,route_short_name,route_long_name,route_type,route_color,agency_id
+ROUTE_000,L1,Ligne 1 - Dakar Plateau / Mermoz,3,1F8A70,AGENCY_1
+ROUTE_001,L2,Ligne 2 - Gare de Dakar / Sacré-Coeur,3,E94F37,AGENCY_1
+ROUTE_002,L3,Ligne 3 - Petersen / Liberté 6,3,393E41,AGENCY_1
+ROUTE_003,L4,Ligne 4 - Colobane / Grand Yoff,3,3F88C5,AGENCY_1
+ROUTE_004,L5,Ligne 5 - Medina / Parcelles Assainies,3,D72638,AGENCY_1
+ROUTE_005,L6,Ligne 6 - Fann / Pikine,3,140F2D,AGENCY_1
+ROUTE_006,L7,Ligne 7 - Point E / Guédiawaye,3,1F8A70,AGENCY_1
+ROUTE_007,L8,Ligne 8 - Mermoz / Thiaroye,3,E94F37,AGENCY_1
+ROUTE_008,L9,Ligne 9 - Sacré-Coeur / Rufisque Centre,3,393E41,AGENCY_1
+ROUTE_009,L10,Ligne 10 - Liberté 6 / Rufisque Gare,3,3F88C5,AGENCY_1
+ROUTE_010,L11,Ligne 11 - Grand Yoff / Bargny,3,D72638,AGENCY_1
+ROUTE_011,L12,Ligne 12 - Parcelles Assainies / Sendou,3,140F2D,AGENCY_1
+ROUTE_012,L13,Ligne 13 - Pikine / Diamniadio,3,1F8A70,AGENCY_1
+ROUTE_013,L14,Ligne 14 - Guédiawaye / Diamniadio Gare,3,E94F37,AGENCY_1
+ROUTE_014,L15,Ligne 15 - Thiaroye / Sébikotane,3,393E41,AGENCY_1
+ROUTE_015,L16,Ligne 16 - Rufisque Centre / Yene,3,3F88C5,AGENCY_1
+ROUTE_016,L17,Ligne 17 - Rufisque Gare / Toubab Dialaw,3,D72638,AGENCY_1
+ROUTE_017,L18,Ligne 18 - Bargny / Ndayane,3,140F2D,AGENCY_1
+ROUTE_018,L19,Ligne 19 - Sendou / Ndayane Port,3,1F8A70,AGENCY_1
+ROUTE_019,L20,Ligne 20 - Diamniadio / Popenguine,3,E94F37,AGENCY_1
+ROUTE_020,L21,Ligne 21 - Diamniadio Gare / Popenguine Plage,3,393E41,AGENCY_1
+ROUTE_021,L22,Ligne 22 - Sébikotane / La Somone,3,3F88C5,AGENCY_1
+ROUTE_022,L23,Ligne 23 - Yene / Nguékhokh,3,D72638,AGENCY_1
+ROUTE_023,L24,Ligne 24 - Toubab Dialaw / Mbour Centre,3,140F2D,AGENCY_1
+ROUTE_024,L25,Ligne 25 - Ndayane / Mbour Gare,3,1F8A70,AGENCY_1

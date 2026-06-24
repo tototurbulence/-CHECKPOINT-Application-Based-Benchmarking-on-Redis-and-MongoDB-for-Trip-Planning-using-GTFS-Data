@@ -1,0 +1,34 @@
+{
+  "name": "gtfs-redis-mongo-benchmark",
+  "version": "1.0.0",
+  "description": "Application-based benchmarking of Redis and MongoDB for trip planning using GTFS data",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "generate-data": "node src/scripts/generateGtfsData.js",
+    "ingest:mongo": "node src/scripts/ingestMongo.js",
+    "ingest:redis": "node src/scripts/ingestRedis.js",
+    "ingest:all": "npm run ingest:mongo && npm run ingest:redis",
+    "benchmark": "node src/scripts/runBenchmark.js",
+    "benchmark:report": "node src/scripts/runBenchmark.js --save",
+    "demo": "node src/scripts/demoTripPlanner.js",
+    "setup": "npm run generate-data && npm run ingest:all"
+  },
+  "keywords": [
+    "gtfs",
+    "redis",
+    "mongodb",
+    "benchmarking",
+    "trip-planning"
+  ],
+  "author": "Habib (TOTO) - Coach Formateur / Software Engineer",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.5",
+    "csv-parser": "^3.0.0",
+    "dotenv": "^16.4.5",
+    "mongodb": "^6.10.0",
+    "redis": "^4.7.0"
+  }
+}
